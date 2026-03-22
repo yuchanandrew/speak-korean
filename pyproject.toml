@@ -1,0 +1,18 @@
+# Run to repackage: python -m pip install -e .
+
+[project]
+name = "speak-korean"
+version = "0.1.0"
+dependencies = [
+    "requests"
+]
+
+[project.scripts]
+speak = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["animation*"]
+exclude = ["backend*", "user_data*"]

@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+PyAudio
+SpeechRecognition
+openai-whisper

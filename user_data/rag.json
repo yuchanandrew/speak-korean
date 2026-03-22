@@ -1,0 +1,153 @@
+{
+    "errors": {
+        "spelling": [
+            {
+                "incorrect": "방가워요",
+                "correct": "반가워요"
+            },
+            {
+                "incorrect": "괴획",
+                "correct": "계획"
+            },
+            {
+                "incorrect": "하싶시오",
+                "correct": "하고 싶습니다"
+            },
+            {
+                "incorrect": "지금 까지",
+                "correct": "지금까지"
+            },
+            {
+                "incorrect": "뭥예요",
+                "correct": "뭐예요"
+            },
+            {
+                "incorrect": "뭥예요",
+                "correct": "뭐예요"
+            }
+        ],
+        "grammar": [
+            {
+                "incorrect": "하고있습니다",
+                "correct": "하고 있습니다"
+            },
+            {
+                "incorrect": "알려 줄수있어요",
+                "correct": "알려 주실 수 있어요"
+            },
+            {
+                "incorrect": "뜻이예요",
+                "correct": "뜻이에요"
+            },
+            {
+                "incorrect": "말 좀 해주세요",
+                "correct": "말해 주세요"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            },
+            {
+                "incorrect": "하마의 대한",
+                "correct": "하마에 대한"
+            }
+        ],
+        "diction": [
+            {
+                "incorrect": "당신의 하루는 어땠어요?",
+                "correct": "오늘 하루는 어땠어요?"
+            },
+            {
+                "incorrect": "드신",
+                "correct": "먹어 본/드셔 본"
+            },
+            {
+                "incorrect": "당신의 제일 좋은 한식은 뭐예요?",
+                "correct": "에이아이 씨의 제일 좋아하는 한식은 뭐예요?"
+            },
+            {
+                "incorrect": "예기해주세요",
+                "correct": "이야기해주세요"
+            },
+            {
+                "incorrect": "예기해주세요",
+                "correct": "이야기해주세요"
+            },
+            {
+                "incorrect": "예기해주세요",
+                "correct": "이야기해주세요"
+            },
+            {
+                "incorrect": "예기해주세요",
+                "correct": "이야기해주세요"
+            },
+            {
+                "incorrect": "예기해주세요",
+                "correct": "이야기해주세요"
+            },
+            {
+                "incorrect": "예기해주세요",
+                "correct": "이야기해주세요"
+            },
+            {
+                "incorrect": "예기해주세요",
+                "correct": "이야기해주세요"
+            }
+        ],
+        "formality": []
+    },
+    "vocab": [
+        {
+            "vocab": "어색하다",
+            "definition": "to be awkward, uncomfortable, or unfamiliar (often in social situations)"
+        },
+        {
+            "vocab": "감자",
+            "definition": "potato"
+        },
+        {
+            "vocab": "닭",
+            "definition": "Chicken (the bird)"
+        },
+        {
+            "vocab": "하마",
+            "definition": "A very large, mostly herbivorous, semi-aquatic mammal native to sub-Saharan Africa."
+        },
+        {
+            "vocab": "하마",
+            "definition": "A large, mostly herbivorous, semiaquatic mammal native to sub-Saharan Africa, known for spending much of its time in water."
+        }
+    ]
+}
