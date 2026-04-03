@@ -1,0 +1,331 @@
+TODO:
+1. Create a verb cleaning class/function.
+    re.search(r"(?:해|하다|합니다|다)")...
+2. 
+
+You’ve actually built something pretty solid already—this is closer to a real system than most “toy” projects. The problem now isn’t functionality, it’s **structure, separation of concerns, and extensibility (especially for multimodal)**.
+
+I’ll keep this clean and practical.
+
+---
+
+# 🧼 1. Make it “cleaner” (architecture fixes)
+
+Right now your `Agent` class is doing **too much**:
+
+* API calls
+* regex parsing
+* RAG storage
+* formatting
+* mode routing
+
+👉 That’s why it feels messy.
+
+---
+
+## ✅ Split into layers (this is the biggest upgrade)
+
+### 1. Router (intent detection)
+
+Handles:
+
+```python
+mode = route(user_query)
+```
+
+Move this OUT of `main()`:
+
+```python
+class Router:
+    def detect(self, text):
+        if re.search(...): return "analysis"
+        if re.search(...): return "translate"
+        return "inquisitive"
+```
+
+---
+
+### 2. LLM Client (pure API)
+
+Your `ask_ollama()` should be isolated:
+
+```python
+class LLMClient:
+    def generate(self, prompt):
+        ...
+        return response.json()
+```
+
+👉 No regex, no logic, just API.
+
+---
+
+### 3. RAG Manager (database only)
+
+Everything touching `rag.json` goes here:
+
+```python
+class RAG:
+    def load(self): ...
+    def save(self): ...
+    def add_vocab(self, data): ...
+    def add_error(self, data): ...
+```
+
+👉 Your `Agent` should NOT directly read/write files.
+
+---
+
+### 4. Processor (post-processing)
+
+Move this out:
+
+```python
+class TextProcessor:
+    def highlight_vocab(self, text, vocab_list): ...
+    def highlight_translation(self, text, translation_list): ...
+```
+
+---
+
+### 5. Agent becomes simple
+
+```python
+class Agent:
+    def __init__(self):
+        self.router = Router()
+        self.llm = LLMClient()
+        self.rag = RAG()
+        self.processor = TextProcessor()
+```
+
+👉 Now your agent is just **orchestration**, not a mess of logic.
+
+---
+
+# ⚠️ 2. Fix subtle bugs / design issues
+
+## ❌ This accumulates duplicates every loop:
+
+```python
+self.vocab_list.append(word["vocab"])
+```
+
+Fix:
+
+```python
+self.vocab_list = [word["vocab"] for word in vocab_list]
+```
+
+---
+
+## ❌ This regex is slightly off:
+
+```python
+(?<![a-zA-Z])\s*([a-zA-Z]+)(?![a-zA-Z])
+```
+
+You don’t want `\s*` in the lookbehind zone.
+
+Fix:
+
+```python
+r"(?<![a-zA-Z])([a-zA-Z]+)(?![a-zA-Z])"
+```
+
+---
+
+## ❌ This only captures ONE word
+
+If user says:
+
+```
+I want to roleplay and practice
+```
+
+You only grab `"I"`
+
+Fix:
+
+```python
+re.findall(r"(?<![a-zA-Z])([a-zA-Z]+)(?![a-zA-Z])", user_query)
+```
+
+---
+
+# 🧠 3. Make it smarter (intent > regex)
+
+Right now:
+
+```python
+if english_match:
+    mode = "translate"
+```
+
+This breaks on:
+
+```
+roleplay을 하고 싶어요
+```
+
+---
+
+## ✅ Better approach (LLM-based routing)
+
+Ask model:
+
+```python
+"Classify intent: translate | analyze | chat"
+```
+
+This removes brittle regex logic entirely.
+
+---
+
+# 🧩 4. Make it multimodal (what you actually want)
+
+Right now you're **text-only**.
+
+Here’s how to level up:
+
+---
+
+## 🖼️ A. Image input (OCR + context)
+
+Add:
+
+```python
+import pytesseract
+from PIL import Image
+```
+
+Flow:
+
+```
+image → OCR → Korean text → your pipeline
+```
+
+---
+
+## 🎤 B. Voice input
+
+Add:
+
+* `whisper` (speech → text)
+
+```python
+import whisper
+
+model = whisper.load_model("base")
+result = model.transcribe("audio.wav")
+```
+
+---
+
+## 🔊 C. Voice output
+
+Use:
+
+* `pyttsx3` (offline)
+* or `gTTS`
+
+---
+
+## 🧠 D. True multimodal LLM (next step)
+
+Instead of Ollama text-only:
+
+* use models that accept:
+
+  * text + image
+  * text + audio
+
+---
+
+# 🧱 5. Clean prompt system (huge improvement)
+
+Right now prompts are long and messy.
+
+---
+
+## ✅ Use templates
+
+```python
+class PromptBuilder:
+    def inquisitive(self, user, rag): ...
+    def analysis(self, user): ...
+    def translate(self, word): ...
+```
+
+---
+
+## ✅ Even better: store prompts in files
+
+```
+/prompts/
+  inquisitive.txt
+  analysis.txt
+  translate.txt
+```
+
+👉 Much easier to iterate.
+
+---
+
+# ⚡ 6. Small but powerful improvements
+
+### ✅ Cache RAG instead of reloading every time
+
+You're doing:
+
+```python
+with open(...) every loop
+```
+
+That’s slow.
+
+---
+
+### ✅ Add logging
+
+Instead of prints:
+
+```python
+import logging
+```
+
+---
+
+### ✅ Add type hints
+
+```python
+def recognize_vocab(self, inner: dict) -> str:
+```
+
+---
+
+# 🧠 Big picture (important)
+
+Right now your system is:
+
+> “Regex-driven chatbot with storage”
+
+You want it to become:
+
+> “Intent-aware, modular, multimodal language learning system”
+
+---
+
+# 🚀 If you want next step
+
+The most impactful upgrade for you would be:
+
+1. Remove regex routing
+2. Replace with LLM intent classification
+3. Add Whisper (voice input)
+
+That alone makes it feel like a **real product**
+
+---
+
+If you want, I can rewrite your entire structure into a **clean production-ready version** (still simple, not overengineered).

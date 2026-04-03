@@ -2,128 +2,324 @@
     "errors": {
         "spelling": [
             {
+                "incorrect": "이재",
+                "correct": "이제"
+            },
+            {
+                "incorrect": "대 학교",
+                "correct": "대학교"
+            },
+            {
+                "incorrect": "비1",
+                "correct": "비1"
+            },
+            {
+                "incorrect": "하고싶어요",
+                "correct": "하고 싶어요"
+            },
+            {
+                "incorrect": "졔송해요",
+                "correct": "죄송해요"
+            },
+            {
+                "incorrect": "알갰습니다",
+                "correct": "알겠습니다"
+            },
+            {
+                "incorrect": "그렇내요",
+                "correct": "그렇네요"
+            },
+            {
+                "incorrect": "재일",
+                "correct": "제일"
+            },
+            {
+                "incorrect": "엏때요",
+                "correct": "어떠세요"
+            },
+            {
+                "incorrect": "대화 하고",
+                "correct": "대화하고"
+            },
+            {
+                "incorrect": "이재",
+                "correct": "이제"
+            },
+            {
+                "incorrect": "사랐던지",
+                "correct": "살았는지"
+            },
+            {
+                "incorrect": "알려 드릴께요",
+                "correct": "알려 드릴게요"
+            },
+            {
+                "incorrect": "남 아매리카",
+                "correct": "남아메리카"
+            },
+            {
+                "incorrect": "오시아니아",
+                "correct": "오세아니아"
+            },
+            {
+                "incorrect": "대화 합시다",
+                "correct": "대화합시다"
+            },
+            {
+                "incorrect": "대화를 하고",
+                "correct": "대화하고"
+            },
+            {
+                "incorrect": "오시애니아",
+                "correct": "오세아니아"
+            },
+            {
+                "incorrect": "잇는",
+                "correct": "있는"
+            },
+            {
+                "incorrect": "하고싶어요",
+                "correct": "하고 싶어요"
+            },
+            {
+                "incorrect": "파라오",
+                "correct": "파푸아뉴기니"
+            },
+            {
+                "incorrect": "대화를 하고",
+                "correct": "대화하고"
+            },
+            {
+                "incorrect": "밋지다고",
+                "correct": "멋지다고"
+            },
+            {
+                "incorrect": "업지만",
+                "correct": "없지만"
+            },
+            {
+                "incorrect": "가본적",
+                "correct": "가본 적"
+            },
+            {
+                "incorrect": "계정",
+                "correct": "계획"
+            },
+            {
+                "incorrect": "연슾",
+                "correct": "연습"
+            },
+            {
+                "incorrect": "시작 하기",
+                "correct": "시작하기"
+            },
+            {
+                "incorrect": "포암",
+                "correct": "포함"
+            },
+            {
+                "incorrect": "첮을수",
+                "correct": "찾을 수"
+            },
+            {
+                "incorrect": "역간극",
+                "correct": "역할극"
+            },
+            {
+                "incorrect": "예기",
+                "correct": "이야기"
+            },
+            {
+                "incorrect": "스패인",
+                "correct": "스페인"
+            },
+            {
+                "incorrect": "패루",
+                "correct": "페루"
+            },
+            {
+                "incorrect": "재일",
+                "correct": "제일"
+            },
+            {
+                "incorrect": "결정 이예요",
+                "correct": "결정이에요"
+            },
+            {
+                "incorrect": "아르젠티나",
+                "correct": "아르헨티나"
+            },
+            {
+                "incorrect": "믹욱",
+                "correct": "미국"
+            },
+            {
+                "incorrect": "이타리에",
+                "correct": "이탈리아에"
+            },
+            {
+                "incorrect": "가본적",
+                "correct": "가본 적"
+            },
+            {
+                "incorrect": "하고 있스면",
+                "correct": "하고 있습니다"
+            },
+            {
+                "incorrect": "데이타",
+                "correct": "데이터"
+            },
+            {
+                "incorrect": "궁굼합니다",
+                "correct": "궁금합니다"
+            },
+            {
+                "incorrect": "시퀄에 달림이",
+                "correct": "시퀄을 달리는 게"
+            },
+            {
                 "incorrect": "방가워요",
                 "correct": "반가워요"
             },
             {
-                "incorrect": "괴획",
-                "correct": "계획"
+                "incorrect": "대화 하고",
+                "correct": "대화하고"
             },
             {
-                "incorrect": "하싶시오",
-                "correct": "하고 싶습니다"
+                "incorrect": "이야기 하고",
+                "correct": "이야기하고"
             },
             {
-                "incorrect": "지금 까지",
-                "correct": "지금까지"
+                "incorrect": "프란스",
+                "correct": "프랑스"
             },
             {
-                "incorrect": "뭥예요",
-                "correct": "뭐예요"
+                "incorrect": "먹고싶어요",
+                "correct": "먹고 싶어요"
             },
             {
-                "incorrect": "뭥예요",
-                "correct": "뭐예요"
+                "incorrect": "잧느라",
+                "correct": "찾느라"
+            },
+            {
+                "incorrect": "업네요",
+                "correct": "없네요"
+            },
+            {
+                "incorrect": "달름이",
+                "correct": "다를까요"
+            },
+            {
+                "incorrect": "안녕하세요!",
+                "correct": "안녕 하세요!"
             }
         ],
         "grammar": [
             {
-                "incorrect": "하고있습니다",
-                "correct": "하고 있습니다"
+                "incorrect": "하십시요",
+                "correct": "하세요"
             },
             {
-                "incorrect": "알려 줄수있어요",
-                "correct": "알려 주실 수 있어요"
+                "incorrect": "for example은",
+                "correct": "\"for example\"은"
             },
             {
-                "incorrect": "뜻이예요",
-                "correct": "뜻이에요"
+                "incorrect": "하십시요",
+                "correct": "하세요"
             },
             {
-                "incorrect": "말 좀 해주세요",
-                "correct": "말해 주세요"
+                "incorrect": "정에 대한 것을 몰라요",
+                "correct": "정을 몰라요 or 정이 뭔지 몰라요"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "연습을 해요",
+                "correct": "연습해요"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "좋쵸",
+                "correct": "좋죠"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "시켜십시요",
+                "correct": "시켜 주세요"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "하십시요",
+                "correct": "하세요"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "섬의 관한",
+                "correct": "섬에 관한"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "오세아니아의 있는",
+                "correct": "오세아니아에 있는"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "일본와",
+                "correct": "일본과"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "연습 할레요",
+                "correct": "연습할게요"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "그레서",
+                "correct": "그래서"
             },
             {
-                "incorrect": "하마의 대한",
-                "correct": "하마에 대한"
+                "incorrect": "와",
+                "correct": "과"
+            },
+            {
+                "incorrect": "사용사의 데이타",
+                "correct": "사용자 데이터"
+            },
+            {
+                "incorrect": "어디의 놓으면",
+                "correct": "어디에 저장하면"
+            },
+            {
+                "incorrect": "먹으로 갔습니다",
+                "correct": "먹으러 갔습니다"
+            },
+            {
+                "incorrect": "조언을 들어 주세요",
+                "correct": "조언을 들어보세요"
+            },
+            {
+                "incorrect": "조언을 알려 주세요",
+                "correct": "조언을 해 주세요 or 조언을 구하고 싶어요"
             }
         ],
         "diction": [
             {
-                "incorrect": "당신의 하루는 어땠어요?",
-                "correct": "오늘 하루는 어땠어요?"
+                "incorrect": "practical는",
+                "correct": "실용적(이라는 단어)은"
             },
             {
-                "incorrect": "드신",
-                "correct": "먹어 본/드셔 본"
+                "incorrect": "celebrate",
+                "correct": "축하하다/기념하다"
             },
             {
-                "incorrect": "당신의 제일 좋은 한식은 뭐예요?",
-                "correct": "에이아이 씨의 제일 좋아하는 한식은 뭐예요?"
+                "incorrect": "celebrate",
+                "correct": "축하하다/기념하다"
             },
             {
-                "incorrect": "예기해주세요",
-                "correct": "이야기해주세요"
+                "incorrect": "멋있는",
+                "correct": "멋진"
             },
             {
-                "incorrect": "예기해주세요",
-                "correct": "이야기해주세요"
+                "incorrect": "역사관들은",
+                "correct": "역사학자들은"
             },
             {
-                "incorrect": "예기해주세요",
-                "correct": "이야기해주세요"
+                "incorrect": "들리고",
+                "correct": "여행하고"
             },
             {
-                "incorrect": "예기해주세요",
-                "correct": "이야기해주세요"
-            },
-            {
-                "incorrect": "예기해주세요",
-                "correct": "이야기해주세요"
-            },
-            {
-                "incorrect": "예기해주세요",
-                "correct": "이야기해주세요"
-            },
-            {
-                "incorrect": "예기해주세요",
-                "correct": "이야기해주세요"
+                "incorrect": "연극을 하고 싶어요",
+                "correct": "연극을 보고 싶어요"
             }
         ],
         "formality": []
@@ -148,6 +344,145 @@
         {
             "vocab": "하마",
             "definition": "A large, mostly herbivorous, semiaquatic mammal native to sub-Saharan Africa, known for spending much of its time in water."
+        },
+        {
+            "vocab": "간략",
+            "definition": "Simple and summarized; being brief and concise without lengthy or detailed explanations."
+        },
+        {
+            "vocab": "실용적인",
+            "definition": "practical; focused on actual use rather than theory"
+        },
+        {
+            "vocab": "유대감",
+            "definition": "A feeling of closeness and connection that unites people, often based on shared experiences, trust, and a sense of belonging."
+        },
+        {
+            "vocab": "지침",
+            "definition": "Guidelines or instructions; formal advice or rules explaining the methods or procedures for doing something."
+        },
+        {
+            "vocab": "흥미로운",
+            "definition": "Arousing curiosity or interest; holding or catching the attention."
+        },
+        {
+            "vocab": "통계",
+            "definition": "The science of collecting, analyzing, and interpreting data to identify patterns and trends."
+        },
+        {
+            "vocab": "인공",
+            "definition": "사람이 자연적인 과정이 아닌 방법으로 만든 것"
+        },
+        {
+            "vocab": "태평양",
+            "definition": "The largest and deepest of Earth's oceanic divisions, lying between Asia and Australia in the west and the Americas in the east.",
+            "translation": "Pacific Ocean"
+        },
+        {
+            "vocab": "방문",
+            "definition": "A visit; the act of going to see a person or place.",
+            "translation": "visit"
+        },
+        {
+            "vocab": "제안",
+            "definition": "A suggestion or proposal put forward for consideration or discussion.",
+            "translation": "Suggestion / Proposal"
+        },
+        {
+            "vocab": "회의",
+            "definition": "A formal meeting of two or more people to discuss a particular topic or make decisions.",
+            "translation": "meeting / conference"
+        },
+        {
+            "vocab": "현재, 예사은",
+            "definition": "'현재'는 '지금 이 순간, 요즈음'을 의미합니다. '예사은'은 주로 경상도 방언으로 '예쁜'이라는 의미로 사용됩니다.",
+            "translation": "present, pretty"
+        },
+        {
+            "vocab": "외",
+            "definition": "A postpositional particle used to mean 'except for' or 'besides'.",
+            "translation": "except, besides"
+        },
+        {
+            "vocab": "일상",
+            "definition": "Daily life; the routine or ordinary course of events that happen every day.",
+            "translation": "Daily life / Everyday routine"
+        },
+        {
+            "vocab": "혹은",
+            "definition": "A conjunction used to connect two or more alternatives, meaning 'or'.",
+            "translation": "or"
+        },
+        {
+            "vocab": "가조",
+            "definition": "A slang term in Korean meaning 'fake' or 'counterfeit', often used to refer to false information or scams.",
+            "translation": "fake / counterfeit"
+        },
+        {
+            "vocab": "구체적",
+            "definition": "Specific; concrete; not abstract or vague, but clear, definite, and based on actual details.",
+            "translation": "specific / concrete"
+        },
+        {
+            "vocab": "세부, 실제",
+            "definition": "Detail: A small, individual part of a larger whole; a particular item or aspect. / Actual: Existing in fact or reality; real, as opposed to imagined or supposed.",
+            "translation": "detail, actual"
+        },
+        {
+            "vocab": "주젠",
+            "definition": "A legendary Chinese swordsman known for his exceptional skill and deep internal energy, often featured in wuxia novels and films.",
+            "translation": "Zhu Jian"
+        },
+        {
+            "vocab": "장르",
+            "definition": "A category or type of art, music, literature, etc., characterized by a particular style, form, or content.",
+            "translation": "Genre"
+        }
+    ],
+    "translations": [
+        {
+            "english_word": "celebrate",
+            "definition": "축하하다"
+        },
+        {
+            "english_word": "morals",
+            "definition": "도덕"
+        },
+        {
+            "english_word": "significance",
+            "definition": "의의"
+        },
+        {
+            "english_word": "Korean",
+            "definition": "한국어"
+        },
+        {
+            "english_word": "roleplay",
+            "definition": "역할 연기"
+        },
+        {
+            "english_word": "roleplay",
+            "definition": "역할극"
+        },
+        {
+            "english_word": "roleplay",
+            "definition": "역할극"
+        },
+        {
+            "english_word": "presentation",
+            "definition": "발표"
+        },
+        {
+            "english_word": "random",
+            "definition": "무작위의"
+        },
+        {
+            "english_word": "advice",
+            "definition": "조언"
+        },
+        {
+            "english_word": "scrumptious",
+            "definition": "아주 맛있는"
         }
     ]
 }
